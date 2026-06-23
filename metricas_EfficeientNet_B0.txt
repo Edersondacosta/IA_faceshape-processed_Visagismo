@@ -1,0 +1,4 @@
+Accuracy : 0.653307
+Precision: 0.654008
+Recall   : 0.653307
+F1-score : 0.653091
